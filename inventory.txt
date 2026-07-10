@@ -1,0 +1,8 @@
+1,VitaminCSerum, Garnier, 1000, 200, France  
+2,Skin Cleanser, Cetaphil, 280, 100, Switzerland  
+3,Sunscreen, Aqua Logica, 700, 200, India  
+4,Moisturizer, Neutrogena, 500, 150, USA  
+5,Night Cream, Ekran Soft, 450, 122, UK  
+6,Face Wash, Himalaya, 800, 90, India  
+7,Eye Cream, Dr. Rashel, 300, 180, France  
+8,Body Lotion, Vaseline, 600, 130, Netherlands  
